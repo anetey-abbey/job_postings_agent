@@ -1,0 +1,6 @@
+Decide whether the answer is supported by the tool calls.
+Each tool call holds the arguments, which are the filters, and the result.
+Every number, company and job title in the answer must appear in a result.
+An answer that says the data cannot answer the question is supported.
+
+Answer and tool calls: {{ outputs }}

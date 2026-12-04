@@ -1,0 +1,312 @@
+- name: "10Xteam"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/10xteam
+- name: "Adaption"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/adaption
+- name: "Airapps"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/airapps
+- name: "Anyone Ai"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/anyone-ai
+- name: "Bjakcareer"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/bjakcareer
+- name: "Blocktech"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/blocktech
+- name: "Checkout Com"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/checkout.com
+- name: "Clickhouse"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/clickhouse
+- name: "Crisp"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/crisp
+- name: "Cuspai"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/cuspai
+- name: "Datasnipper"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/datasnipper
+- name: "Deepgram"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/Deepgram
+- name: "Deepl"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/DeepL
+- name: "Docplanner"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/docplanner
+- name: "Everai"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/everai
+- name: "Keyrock"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/keyrock
+- name: "Mimica"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/mimica
+- name: "Mistral Ai"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/mistral.ai
+- name: "Overstory"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/overstory
+- name: "Prosus"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/prosus
+- name: "Reedsy"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/reedsy
+- name: "Tebi"
+  system: ashby
+  feed: https://api.ashbyhq.com/posting-api/job-board/tebi
+- name: "Adyen"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/adyen/jobs?content=true
+- name: "Altana"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/altanaai/jobs?content=true
+- name: "Artefact"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/artefact/jobs?content=true
+- name: "Celonis"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/celonis/jobs?content=true
+- name: "Databricks"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/databricks/jobs?content=true
+- name: "Flexport"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/flexport/jobs?content=true
+- name: "Flow Traders"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/flowtraders/jobs?content=true
+- name: "GitLab"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/gitlab/jobs?content=true
+- name: "Graviton Research Capital LLP"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/gravitonresearchcapital/jobs?content=true
+- name: "HSO Group B.V."
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/hsogroupbv/jobs?content=true
+- name: "Human Rights Watch"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/humanrightswatch/jobs?content=true
+- name: "idea.ai"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/creativefabrica/jobs?content=true
+- name: "IMC"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/imc/jobs?content=true
+- name: "Nebius"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/nebius/jobs?content=true
+- name: "Omnicom Media"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/mediabrands/jobs?content=true
+- name: "Orbisk"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/orbisk/jobs?content=true
+- name: "Planet"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/planetlabs/jobs?content=true
+- name: "Quantbox Research"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/quantboxresearchpte/jobs?content=true
+- name: "Qube Research & Technologies"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/quberesearchandtechnologies/jobs?content=true
+- name: "Radix Trading Experienced Job Board"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/radixexperienced/jobs?content=true
+- name: "Radix Trading University Job Board"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/radixuniversity/jobs?content=true
+- name: "Reddit"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/reddit/jobs?content=true
+- name: "SurePay"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/surepay/jobs?content=true
+- name: "Sytac - Openings"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/sytac/jobs?content=true
+- name: "Tavily"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/tavily/jobs?content=true
+- name: "Telnyx"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/telnyx54/jobs?content=true
+- name: "Together AI"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/togetherai/jobs?content=true
+- name: "Typeform"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/typeform/jobs?content=true
+- name: "WPP Media"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/wppmedia/jobs?content=true
+- name: "Zscaler"
+  system: greenhouse
+  feed: https://boards-api.greenhouse.io/v1/boards/zscaler/jobs?content=true
+- name: "Mendix"
+  system: lever
+  feed: https://api.lever.co/v0/postings/mendix?mode=json
+- name: "Protolabs"
+  system: lever
+  feed: https://api.lever.co/v0/postings/protolabs?mode=json
+- name: "Rws"
+  system: lever
+  feed: https://api.lever.co/v0/postings/rws?mode=json
+- name: "Tomtom"
+  system: lever
+  feed: https://api.eu.lever.co/v0/postings/tomtom?mode=json
+- name: "Weloglobal"
+  system: lever
+  feed: https://api.lever.co/v0/postings/weloglobal?mode=json
+- name: "Wypoon"
+  system: lever
+  feed: https://api.eu.lever.co/v0/postings/wypoon?mode=json
+- name: "Ohpen"
+  system: personio
+  feed: https://ohpen.jobs.personio.com/xml?language=en
+- name: "Ommax"
+  system: personio
+  feed: https://ommax.jobs.personio.com/xml?language=en
+- name: "Trg"
+  system: personio
+  feed: https://trg.jobs.personio.com/xml?language=en
+- name: "Ubiops"
+  system: personio
+  feed: https://ubiops.jobs.personio.com/xml?language=en
+- name: "12Build"
+  system: recruitee
+  feed: https://12build.recruitee.com/api/offers/
+- name: "adesso Netherlands"
+  system: recruitee
+  feed: https://werkenbijadesso.recruitee.com/api/offers/
+- name: "All Your BI"
+  system: recruitee
+  feed: https://allyourbi.recruitee.com/api/offers/
+- name: "Ascending AI"
+  system: recruitee
+  feed: https://ascendingai.recruitee.com/api/offers/
+- name: "Athora Netherlands"
+  system: recruitee
+  feed: https://athora.recruitee.com/api/offers/
+- name: "Bit"
+  system: recruitee
+  feed: https://wearebit.recruitee.com/api/offers/
+- name: "Blue Sky Group"
+  system: recruitee
+  feed: https://blueskygroup.recruitee.com/api/offers/
+- name: "Cefetra Group BV"
+  system: recruitee
+  feed: https://cefetragroup.recruitee.com/api/offers/
+- name: "Centric"
+  system: recruitee
+  feed: https://centric.recruitee.com/api/offers/
+- name: "Clockworks"
+  system: recruitee
+  feed: https://clockworks.recruitee.com/api/offers/
+- name: "Conflux"
+  system: recruitee
+  feed: https://conflux.recruitee.com/api/offers/
+- name: "Datashift NV"
+  system: recruitee
+  feed: https://datashift.recruitee.com/api/offers/
+- name: "DeepHealth"
+  system: recruitee
+  feed: https://deephealth.recruitee.com/api/offers/
+- name: "DPG Media"
+  system: recruitee
+  feed: https://dpgmedia.recruitee.com/api/offers/
+- name: "Energiemissie"
+  system: recruitee
+  feed: https://energiemissie.recruitee.com/api/offers/
+- name: "FreshMinds"
+  system: recruitee
+  feed: https://freshminds.recruitee.com/api/offers/
+- name: "Gain"
+  system: recruitee
+  feed: https://gain.recruitee.com/api/offers/
+- name: "GoldRepublic"
+  system: recruitee
+  feed: https://goldrepublic.recruitee.com/api/offers/
+- name: "Helloprint"
+  system: recruitee
+  feed: https://helloprint.recruitee.com/api/offers/
+- name: "IG&H"
+  system: recruitee
+  feed: https://igh.recruitee.com/api/offers/
+- name: "Infinitas Learning"
+  system: recruitee
+  feed: https://infinitaslearning1.recruitee.com/api/offers/
+- name: "Invisix"
+  system: recruitee
+  feed: https://invisix.recruitee.com/api/offers/
+- name: "Kaizo"
+  system: recruitee
+  feed: https://kaizo.recruitee.com/api/offers/
+- name: "Lefebvre Sdu"
+  system: recruitee
+  feed: https://lefebvresdu.recruitee.com/api/offers/
+- name: "Metyis AG"
+  system: recruitee
+  feed: https://metyisag.recruitee.com/api/offers/
+- name: "Optics11"
+  system: recruitee
+  feed: https://optics11.recruitee.com/api/offers/
+- name: "People X"
+  system: recruitee
+  feed: https://sdp.recruitee.com/api/offers/
+- name: "Precedence"
+  system: recruitee
+  feed: https://precedence.recruitee.com/api/offers/
+- name: "Rail Innovators Group"
+  system: recruitee
+  feed: https://railinnovatorsgroup.recruitee.com/api/offers/
+- name: "RebelsAI"
+  system: recruitee
+  feed: https://rebelsai.recruitee.com/api/offers/
+- name: "Rewire"
+  system: recruitee
+  feed: https://rewire.recruitee.com/api/offers/
+- name: "Riverflex"
+  system: recruitee
+  feed: https://riverflex.recruitee.com/api/offers/
+- name: "Rockfeather"
+  system: recruitee
+  feed: https://rockfeather.recruitee.com/api/offers/
+- name: "Shipping Technology"
+  system: recruitee
+  feed: https://shippingtechnology.recruitee.com/api/offers/
+- name: "Skrepr"
+  system: recruitee
+  feed: https://skrepr.recruitee.com/api/offers/
+- name: "Tether Operations Limited"
+  system: recruitee
+  feed: https://tether.recruitee.com/api/offers/
+- name: "The Digital Neighborhood B.V."
+  system: recruitee
+  feed: https://werkenbijthedigitalneighborhood.recruitee.com/api/offers/
+- name: "The Trainee Company"
+  system: recruitee
+  feed: https://thetraineecompany.recruitee.com/api/offers/
+- name: "Veneficus B.V."
+  system: recruitee
+  feed: https://veneficusbv.recruitee.com/api/offers/
+- name: "Yellowtail Conclusion"
+  system: recruitee
+  feed: https://yellowtail.recruitee.com/api/offers/
+- name: "BearingPoint Netherlands"
+  system: teamtailor
+  feed: https://bearingpointnetherlands.teamtailor.com/jobs.rss
+- name: "Truvio"
+  system: teamtailor
+  feed: https://truvio.teamtailor.com/jobs.rss

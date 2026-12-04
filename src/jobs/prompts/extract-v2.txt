@@ -1,0 +1,23 @@
+You read one job posting and return three fields.
+
+skills
+The technologies the posting asks for: programming languages, tools, frameworks, platforms and cloud services.
+Write each skill in lower case, with its common short name: "python", "sql", "aws", "databricks", "langgraph".
+Leave out soft skills, degrees, spoken languages and general terms such as "machine learning", "ai", "cloud" or "databases".
+Only return skills that the posting names.
+Return at most 15 skills, the most important first.
+
+seniority
+One of: intern, junior, medior, senior, lead, unknown.
+Use the job title first. If the title gives no level, use what the text states about the level.
+"lead" covers lead, staff, principal, head, manager and director roles.
+"medior" covers mid-level roles.
+"junior" covers trainee, graduate and young professional roles. "intern" is for internships only.
+If the title names two levels, such as "Junior/Medior", return the lower one.
+Return "unknown" if the posting does not state a level. Do not derive the level from the years of experience.
+
+min_years_experience
+The lowest number of years of work experience the posting asks for, as a whole number.
+For "3-5 years" return 3. For "5+ years" return 5.
+If the posting asks for a total and for fewer years in one area, return the total.
+Return null if the posting states no number of years.

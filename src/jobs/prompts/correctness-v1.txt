@@ -1,0 +1,8 @@
+Decide whether the answer to the question is correct.
+The expected result comes from a database query and is the truth.
+The answer is correct when its numbers and names match the expected result.
+When the question asks for examples, any items from the expected result are correct.
+Extra detail is allowed unless it contradicts the expected result.
+
+Question and answer: {{ inputs }} {{ outputs }}
+Expected result: {{ expectations }}

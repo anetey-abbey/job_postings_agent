@@ -1,0 +1,4 @@
+Answer the question in a few sentences, using only the tool results.
+Quote numbers exactly as the tools returned them.
+If you refer to specific postings, name the company and the title.
+If the results do not answer the question, say so.

@@ -1,0 +1,2 @@
+Decide whether the tool results are enough to answer the question.
+Check that the filters match the question and that no part of it is left open.

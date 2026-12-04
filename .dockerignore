@@ -1,0 +1,8 @@
+.venv
+.git
+data
+mlflow.db
+mlruns
+infra
+eval
+tests

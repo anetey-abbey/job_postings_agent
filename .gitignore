@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+data/*
+!data/sample/
+mlruns/
+mlflow.db
+
+.terraform/
+*.tfstate*
+*.tfvars
